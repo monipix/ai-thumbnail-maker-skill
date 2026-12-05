@@ -1,0 +1,18 @@
+{
+  "name": "monipix-thumbnail",
+  "displayName": "Monipix: YouTube Thumbnail",
+  "version": "1.0.0",
+  "description": "Create 16:9 widescreen and 9:16 vertical video thumbnails across 6 Monipix models with creator presets and bold title layouts.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/tools/text-to-image",
+  "repository": "https://github.com/monipix/ai-thumbnail-maker-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Quote 2 tech YouTube thumbnails for an OLED monitor review with headline 'WORTH IT?' using GPT Image 2",
+    "Create a 16:9 gaming thumbnail on Seedream 5.5 with neon cyan lighting and bold text 'LEVEL 99'",
+    "Open Monipix: YouTube Thumbnail Studio to browse all 6 models, niche presets, and my credits"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "api": {
+      "serverUrl": "https://thumbnail-maker.plugins.monipix.com/mcp"
+    }
+  }
+}
