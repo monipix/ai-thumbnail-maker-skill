@@ -1,0 +1,12 @@
+{
+  "name": "monipix-thumbnail-maker",
+  "version": "1.0.0",
+  "description": "Create 16:9 widescreen and 9:16 vertical video thumbnails across 6 Monipix models with creator presets and bold title layouts.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "api": {
+      "httpUrl": "https://thumbnail-maker.plugins.monipix.com/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}
